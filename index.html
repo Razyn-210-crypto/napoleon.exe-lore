@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101018">
+<title>NAPOLEÓN BONAPARTE — HISTORIA MAXXED</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&family=Inter:wght@400;600;800;900&display=swap');
+:root{--bg:#101018;--panel:#1a1a27;--cream:#fff1d0;--red:#ff3b4e;--yellow:#ffe45e;--blue:#73d7ff;--green:#9cff9c;--muted:#aaa8bb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}.mono{font-family:'Space Mono',monospace}.display{font-family:'Archivo Black',Impact,sans-serif;letter-spacing:-.055em;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:14px 5vw;background:#101018eF;border-bottom:1px solid #ffffff20;backdrop-filter:blur(12px)}
+.brand{font-family:'Archivo Black';font-size:1.05rem;color:var(--yellow)}.navlinks{display:flex;gap:22px;font:700 .72rem 'Space Mono';text-transform:uppercase}.navlinks a:hover{color:var(--yellow)}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:8vh 8vw;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 45%,#64202b 0,transparent 42%),linear-gradient(135deg,#151522,#101018 65%)}
+.kicker{display:inline-block;background:var(--yellow);color:#111;padding:8px 12px;font:700 .72rem 'Space Mono';transform:rotate(-2deg)}
+h1{font-size:clamp(4rem,10vw,9rem);line-height:.82;margin:24px 0 20px;text-shadow:7px 7px 0 var(--red)}h1 span{color:var(--yellow);display:block}
+.hero p{max-width:580px;color:#d6d2df;font-size:1.1rem;line-height:1.7}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{border:0;padding:14px 18px;font:900 .8rem 'Space Mono';text-transform:uppercase;cursor:pointer;transition:.2s;display:inline-block}.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 #fff}.primary{background:var(--red);color:white}.secondary{background:var(--yellow);color:#111}
+.portrait-wrap{position:relative;display:grid;place-items:center;min-height:430px}.portrait{width:min(100%,440px);aspect-ratio:1/1.12;border:5px solid var(--cream);background:linear-gradient(145deg,#d7b58b,#6c3e38);display:grid;place-items:center;position:relative;transform:rotate(2deg);box-shadow:16px 16px 0 var(--red);overflow:hidden}
+.portrait .emoji{font-size:clamp(9rem,23vw,17rem);filter:drop-shadow(8px 8px 0 #39221f);transform:rotate(-4deg)}.portrait-label{position:absolute;bottom:16px;left:16px;background:var(--cream);color:#17131a;padding:9px 12px;font:700 .75rem 'Space Mono';transform:rotate(-3deg)}
+.sticker{position:absolute;font:900 1rem 'Space Mono';padding:10px 13px;color:#111;background:var(--blue);transform:rotate(9deg);right:-2%;top:10%;box-shadow:4px 4px #111}.sticker.two{top:auto;right:auto;left:-4%;bottom:14%;background:var(--green);transform:rotate(-9deg)}
+.marquee{overflow:hidden;background:var(--yellow);color:#111;padding:13px 0;font:900 1rem 'Space Mono';white-space:nowrap;transform:rotate(-1deg) scale(1.02)}.marquee div{display:inline-block;animation:scroll 24s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:90px 8vw;scroll-margin-top:70px}.section-tag{color:var(--red);font:700 .75rem 'Space Mono';text-transform:uppercase}.section-title{font-size:clamp(2.5rem,6vw,5.5rem);line-height:.95;margin:12px 0 35px}.section-title em{color:var(--yellow);font-style:normal}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:var(--panel);border:1px solid #ffffff20;padding:22px;min-height:130px}.stat b{display:block;font:clamp(2rem,4vw,3.5rem) 'Archivo Black';color:var(--yellow)}.stat span{font: .7rem 'Space Mono';color:var(--muted);text-transform:uppercase}
+.timeline{position:relative;max-width:950px;margin:auto}.timeline:before{content:"";position:absolute;left:22px;top:0;bottom:0;width:3px;background:var(--red)}
+.event{display:grid;grid-template-columns:48px 1fr;gap:20px;margin:0 0 24px;position:relative}.dot{width:17px;height:17px;border:4px solid var(--yellow);background:var(--bg);border-radius:50%;margin:23px 0 0 15px;z-index:1}.event-card{background:var(--panel);border:1px solid #ffffff20;padding:22px 24px;transition:.2s}.event-card:hover{transform:translateX(7px);border-color:var(--yellow)}.year{font:700 .78rem 'Space Mono';color:var(--yellow)}.event h3{font-size:1.35rem;margin:8px 0}.event p{color:#c9c6d2;line-height:1.65;margin:0}.meme{display:inline-block;margin-top:12px;color:#111;background:var(--green);font:700 .68rem 'Space Mono';padding:6px 9px;transform:rotate(-1deg)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{padding:28px;background:var(--panel);border:1px solid #ffffff20;min-height:230px}.info-card h3{font:2rem 'Archivo Black';margin:8px 0 14px}.info-card p{color:#c9c6d2;line-height:1.7}.info-card .big{font-size:3rem}
+.warning{background:var(--red);color:#fff;padding:28px 32px;margin-top:20px;transform:rotate(.5deg)}.warning b{font:1.3rem 'Archivo Black';display:block;margin-bottom:8px}.warning p{margin:0;line-height:1.6}
+.quiz{background:var(--cream);color:#17131a;padding:35px;max-width:780px;margin:auto;box-shadow:10px 10px 0 var(--red)}.quiz h3{font:clamp(1.8rem,4vw,3rem) 'Archivo Black';margin:0 0 8px}.quiz p{font-family:'Space Mono';font-size:.8rem}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.answer{background:#fff;border:2px solid #17131a;color:#17131a;padding:14px;text-align:left;font:700 .85rem 'Space Mono';cursor:pointer}.answer:hover{background:var(--yellow)}.answer:disabled{opacity:.75;cursor:default}.feedback{font:700 .85rem 'Space Mono';min-height:25px}
+footer{padding:45px 8vw;background:#08080d;color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:.72rem 'Space Mono'}
+#top{position:fixed;right:18px;bottom:18px;background:var(--yellow);color:#111;border:0;padding:12px;font-weight:900;cursor:pointer;z-index:9}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:70px 7vw}.portrait-wrap{min-height:330px}.portrait{max-width:330px}.navlinks{gap:10px;font-size:.58rem}.stats{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}section{padding:70px 7vw}}
+@media(max-width:480px){.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.answers{grid-template-columns:1fr}.hero{min-height:auto}.portrait-wrap{min-height:290px}.sticker{right:0}.sticker.two{left:0}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="#inicio">NAPOLEÓN.EXE</a><div class="navlinks"><a href="#lore">Lore</a><a href="#timeline">Timeline</a><a href="#facts">Facts</a><a href="#quiz">Quiz</a></div></nav>
+<header class="hero" id="inicio">
+ <div><span class="kicker">HISTORIA EUROPEA // MODO LEGENDARIO</span><h1 class="display">NAPOLEÓN <span>BONAPARTE</span></h1>
+ <p>De oficial corso a emperador de Francia. Un ascenso político y militar extraordinario, una Europa en modo caos y un final bastante menos glorioso. La historia real, pero con energía de internet.</p>
+ <div class="hero-actions"><a class="btn primary" href="#timeline">DESBLOQUEAR LORE ↓</a><a class="btn secondary" href="#quiz">¿SABES HISTORIA?</a></div></div>
+ <div class="portrait-wrap"><div class="portrait"><div class="emoji">🎩</div><div class="portrait-label">EMPEROR ENERGY · 1804</div></div><div class="sticker">AURA: +9999</div><div class="sticker two">CORSICA MODE</div></div>
+</header>
+<div class="marquee"><div>⚡ REVOLUCIÓN FRANCESA • IMPERIO • CÓDIGO NAPOLEÓNICO • WATERLOO • EXILIO • HISTORIA MAXXED • ⚡ REVOLUCIÓN FRANCESA • IMPERIO • CÓDIGO NAPOLEÓNICO • WATERLOO • EXILIO • HISTORIA MAXXED • </div></div>
+<section id="lore"><div class="section-tag">// EL PERSONAJE PRINCIPAL</div><h2 class="section-title display">¿QUIÉN ERA ESTE <em>NPC?</em></h2>
+ <div class="stats"><div class="stat"><b>1769</b><span>Nacimiento en Córcega</span></div><div class="stat"><b>1804</b><span>Se convierte en emperador</span></div><div class="stat"><b>1815</b><span>Derrota definitiva</span></div><div class="stat"><b>1821</b><span>Muere en Santa Elena</span></div></div>
+ <p style="max-width:800px;color:#c9c6d2;line-height:1.8;margin-top:30px">Napoleón Bonaparte (1769–1821) fue un militar y gobernante francés. Nació en Ajaccio, Córcega, poco después de que la isla pasara a dominio francés. Aprovechó las oportunidades abiertas por la Revolución francesa, destacó como comandante y terminó concentrando el poder en Francia. Su legado mezcla reformas duraderas, expansión imperial y guerras devastadoras.</p>
+</section>
+<section id="timeline" style="background:#151520"><div class="section-tag">// LA SAGA COMPLETA</div><h2 class="section-title display">TIMELINE <em>DEL CAOS</em></h2>
+ <div class="timeline">
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1769</div><h3>Spawn en Córcega 🇫🇷</h3><p>Nace en Ajaccio, en una familia de la pequeña nobleza corsa. Años después estudia en academias militares de Francia.</p><span class="meme">ORIGIN STORY UNLOCKED</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1793</div><h3>Tolón: primer gran highlight</h3><p>Durante la Revolución francesa, participa en el sitio de Tolón. Su actuación militar le ayuda a ganar reconocimiento y ascender.</p><span class="meme">REPUTACIÓN +100</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1796–1797</div><h3>Campaña de Italia: modo carry</h3><p>Dirige al ejército francés en Italia y obtiene victorias importantes contra fuerzas austriacas y sus aliados. Su fama crece en Francia.</p><span class="meme">BUILD DE GENERAL META</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1799</div><h3>Golpe del 18 de Brumario</h3><p>Participa en un golpe de Estado que derriba al Directorio. Se establece el Consulado y Napoleón se convierte en Primer Cónsul.</p><span class="meme">CAMBIO DE RÉGIMEN DETECTADO</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1804</div><h3>Emperador: corona equipada 👑</h3><p>Es proclamado emperador de los franceses. Ese mismo año se promulga el Código Civil, conocido como Código Napoleónico, que influiría en muchos sistemas legales.</p><span class="meme">ADMINISTRADOR DEL SERVER</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1805</div><h3>Austerlitz: victoria legendaria</h3><p>Derrota a los ejércitos ruso y austriaco en la batalla de Austerlitz. Sin embargo, la guerra naval contra Gran Bretaña no le favorece: pierde en Trafalgar.</p><span class="meme">VICTORIA EN TIERRA / L EN EL MAR</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1812</div><h3>La invasión de Rusia: mala decisión</h3><p>La campaña termina en desastre para la Grande Armée. La retirada, el frío, la falta de suministros y la resistencia rusa contribuyen a pérdidas enormes.</p><span class="meme">EL PLAN NO SALIÓ COMO EL BRO ESPERABA</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1814–1815</div><h3>Abdicación, comeback y Waterloo</h3><p>Abdica en 1814 y es enviado a la isla de Elba. Regresa al poder durante los Cien Días, pero es derrotado en Waterloo en junio de 1815.</p><span class="meme">COMEBACK CANCELADO</span></div></article>
+  <article class="event"><div class="dot"></div><div class="event-card"><div class="year">1821</div><h3>Fin de partida en Santa Elena</h3><p>Exiliado por los británicos en la isla de Santa Elena, muere en 1821. Su figura sigue generando debate histórico.</p><span class="meme">LEGADO: PERMANENTE</span></div></article>
+ </div>
+</section>
+<section id="facts"><div class="section-tag">// DATOS QUE SÍ SON CANON</div><h2 class="section-title display">LORE <em>IMPORTANTE</em></h2>
+ <div class="split">
+  <div class="info-card"><div class="big">⚖️</div><h3>Código Napoleónico</h3><p>El Código Civil de 1804 consolidó principios como la igualdad civil masculina ante la ley y la protección de la propiedad. También mantuvo fuertes desigualdades, especialmente para las mujeres.</p></div>
+  <div class="info-card"><div class="big">🗺️</div><h3>Europa en expansión</h3><p>Las campañas napoleónicas extendieron la influencia francesa por gran parte de Europa. También provocaron guerras, ocupaciones, resistencias y cambios políticos profundos.</p></div>
+  <div class="info-card"><div class="big">📚</div><h3>Reformas del Estado</h3><p>Su gobierno reorganizó la administración, impulsó la educación secundaria estatal y creó instituciones financieras como el Banco de Francia.</p></div>
+  <div class="info-card"><div class="big">🧠</div><h3>Genio… ¿sin límites?</h3><p>Fue un estratega notable, pero no invencible. Sus decisiones, el desgaste de las guerras y la resistencia de otros pueblos contribuyeron a su caída.</p></div>
+ </div>
+ <div class="warning"><b>⚠️ CONTEXTO HISTÓRICO: NO TODO ERA W</b><p>El régimen napoleónico también censuró la prensa, restringió libertades políticas, restableció la esclavitud en las colonias francesas en 1802 y sostuvo guerras con enormes costos humanos. Una historia seria no convierte la conquista en un simple meme.</p></div>
+</section>
+<section id="quiz" style="background:#151520"><div class="section-tag">// EXAMEN FINAL: ¿ERES HISTORIANO O PURO HUMO?</div><h2 class="section-title display">CHECKEA TU <em>LORE</em></h2>
+ <div class="quiz"><h3 id="question">Pregunta 1/5</h3><p id="prompt">¿En qué isla murió Napoleón?</p><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="btn primary" id="next" style="display:none">SIGUIENTE →</button></div>
+</section>
+<footer><span>NAPOLEÓN.EXE — HISTORIA EN MODO MAXXED</span><span>Hecho para aprender, no para glorificar guerras.</span><span>© 2026 · FIN DEL LORE</span></footer>
+<button id="top" aria-label="Volver arriba" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ TOP</button>
+<script>
+const questions=[
+ {q:"¿Dónde nació Napoleón?",a:["Ajaccio, Córcega","París, Francia","Roma, Italia","Madrid, España"],c:0,e:"Nació en Ajaccio, en la isla de Córcega, en 1769."},
+ {q:"¿Qué ocurrió en 1799?",a:["La batalla de Waterloo","El golpe del 18 de Brumario","Su coronación imperial","La invasión de Rusia"],c:1,e:"El golpe del 18 de Brumario llevó al establecimiento del Consulado."},
+ {q:"¿En qué año fue proclamado emperador?",a:["1789","1799","1804","1815"],c:2,e:"Fue proclamado emperador de los franceses en 1804."},
+ {q:"¿Qué campaña terminó en desastre en 1812?",a:["Egipto","España","Italia","Rusia"],c:3,e:"La invasión de Rusia de 1812 debilitó gravemente a la Grande Armée."},
+ {q:"¿En qué batalla fue derrotado definitivamente en 1815?",a:["Austerlitz","Waterloo","Trafalgar","Tolón"],c:1,e:"Waterloo, en junio de 1815, puso fin a su regreso al poder."}
+];
+let index=0,score=0,locked=false;
+const qTitle=document.getElementById('question'),prompt=document.getElementById('prompt'),answers=document.getElementById('answers'),feedback=document.getElementById('feedback'),next=document.getElementById('next');
+function render(){locked=false;let item=questions[index];qTitle.textContent=`Pregunta ${index+1}/${questions.length}`;prompt.textContent=item.q;answers.innerHTML='';feedback.textContent='';next.style.display='none';item.a.forEach((label,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=String.fromCharCode(65+i)+'. '+label;b.onclick=()=>choose(i,b);answers.appendChild(b)})}
+function choose(i,button){if(locked)return;locked=true;let item=questions[index];[...answers.children].forEach((b,j)=>{b.disabled=true;if(j===item.c)b.style.background='#9cff9c';else if(j===i)b.style.background='#ffb7bd'});if(i===item.c){score++;feedback.textContent='CORRECTO. AURA HISTÓRICA +1. '+item.e}else feedback.textContent='NOPE. '+item.e;next.textContent=index===questions.length-1?'VER RESULTADO':'SIGUIENTE →';next.style.display='inline-block'}
+next.onclick=()=>{if(index<questions.length-1){index++;render()}else{qTitle.textContent='RESULTADO FINAL';prompt.textContent=`Obtuviste ${score} de ${questions.length}.`;answers.innerHTML='';feedback.textContent=score===5?'PERFECT RUN. HISTORIA MAXXED.':score>=3?'Buen run. Te sabes bastante del lore.':'Toca repasar el timeline, comandante.';next.textContent='REPETIR QUIZ';next.onclick=()=>{index=0;score=0;next.onclick=advance;render()}}};
+function advance(){if(index<questions.length-1){index++;render()}else{qTitle.textContent='RESULTADO FINAL';prompt.textContent=`Obtuviste ${score} de ${questions.length}.`;answers.innerHTML='';feedback.textContent=score===5?'PERFECT RUN. HISTORIA MAXXED.':score>=3?'Buen run. Te sabes bastante del lore.':'Toca repasar el timeline, comandante.';next.textContent='REPETIR QUIZ';next.onclick=()=>{index=0;score=0;next.onclick=advance;render()}}}
+next.onclick=advance;render();
+</script>
+</body>
+</html>
